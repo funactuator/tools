@@ -1,0 +1,6 @@
+{
+  "client_id": "https://funactuator.github.io/tools/hima/kilo-client.json",
+  "client_name": "Hima Voice",
+  "grant_types": ["urn:ietf:params:oauth:grant-type:device_code", "refresh_token"],
+  "token_endpoint_auth_method": "none"
+}
